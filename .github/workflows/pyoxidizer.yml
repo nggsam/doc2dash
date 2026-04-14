@@ -46,7 +46,7 @@ jobs:
           ./doc2dash.exe --version
         if: runner.os == 'Windows'
 
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v7
         with:
           name: binaries
           path: build/*
